@@ -258,7 +258,7 @@ Proyecto desarrollado en 30 horas durante el Hackaton Campus Salud
 Gandia 2026 por un equipo de 4 estudiantes de la Universitat de
 València.
 
-- **Iñaki Martín Sorribes** — [GitHub](https://github.com/imartinsorribes) · [LinkedIn](https://www.linkedin.com/in/inaki-martin-sorribes/)
+- **Iñaki Martín Sorribes** 
 - **Hugo Frasquet García**
 - **Miguel Royo Segarra**
 - **Iker Cuadros Ruiz**
